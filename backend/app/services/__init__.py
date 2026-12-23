@@ -1,0 +1,1 @@
+SERVICE_VERSION = "campusflow-mvp-v1"
