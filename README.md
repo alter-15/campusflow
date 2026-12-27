@@ -4,7 +4,8 @@
 
 ## 公网部署链接
 
-> 待部署完成后填写（例如：https://your-app.onrender.com）
+> https://campusflow-i3ng.onrender.com
+
 
 ## 测试账号
 
