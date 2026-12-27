@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm
+*.log
+backend/data/uploads/
+backend/data/region_results/
+node_modules/
